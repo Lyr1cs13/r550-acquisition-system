@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="904" height="363" viewBox="0 0 904 363" role="img">
+<title>Lifecycle</title>
+<rect width="904" height="363" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(0 0) scale(1)">
+<text x="20" y="33" text-anchor="start" fill="#122b36" font-size="21" font-weight="700">(a)  Session control</text>
+<rect x="34" y="77" width="116" height="42" rx="21" fill="#e6f4f6" stroke="#006d88" stroke-width="1.5"/>
+<text x="92" y="104" text-anchor="middle" fill="#006d88" font-size="18" font-weight="700">New</text>
+<rect x="271" y="77" width="116" height="42" rx="21" fill="#e6f4f6" stroke="#006d88" stroke-width="1.5"/>
+<text x="329" y="104" text-anchor="middle" fill="#006d88" font-size="18" font-weight="700">Active</text>
+<path d="M151 98L268 98" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260.0 103.0L268.0 98.0L260.0 93.0" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="207" y="84" text-anchor="middle" fill="#49606b" font-size="17" font-weight="400">Start</text>
+<path d="M388 98H410V54H329" fill="none" stroke="#006d88" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M329 54L329 75" fill="none" stroke="#006d88" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M324.0 67.0L329.0 75.0L334.0 67.0" fill="none" stroke="#006d88" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="267" y="163" text-anchor="middle" fill="#006d88" font-size="17" font-weight="400">Accept, reject or gap</text>
+<path d="M376 117L376 289" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M371.0 281.0L376.0 289.0L381.0 281.0" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="339" y="251" text-anchor="end" fill="#49606b" font-size="17" font-weight="400">Pause, block or uncertain</text>
+<rect x="271" y="288" width="116" height="42" rx="21" fill="#f3ecf9" stroke="#7341a0" stroke-width="1.5"/>
+<text x="329" y="315" text-anchor="middle" fill="#7341a0" font-size="18" font-weight="700">Paused</text>
+<path d="M270 309H60V132H232" fill="none" stroke="#7341a0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232 132L273 108" fill="none" stroke="#7341a0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268.6 116.4L273.0 108.0L263.6 107.7" fill="none" stroke="#7341a0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="218" text-anchor="start" fill="#7341a0" font-size="17" font-weight="700">Resume</text>
+</g>
+<path d="M452 18V345" fill="none" stroke="#d3e2e6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(464 0) scale(1)">
+<text x="20" y="33" text-anchor="start" fill="#122b36" font-size="21" font-weight="700">(b)  Terminal states</text>
+<text x="18" y="104" text-anchor="start" fill="#122b36" font-size="17" font-weight="700">Active</text>
+<path d="M165 98L279 98" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M271.0 103.0L279.0 98.0L271.0 93.0" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="220" y="86" text-anchor="middle" fill="#49606b" font-size="17" font-weight="400">End</text>
+<rect x="284" y="76" width="138" height="44" rx="22" fill="#0b3140" stroke="none" stroke-width="1.5"/>
+<text x="353" y="104" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">Complete</text>
+<text x="18" y="210" text-anchor="start" fill="#122b36" font-size="17" font-weight="700">Active</text>
+<path d="M165 204L279 204" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M271.0 209.0L279.0 204.0L271.0 199.0" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="220" y="192" text-anchor="middle" fill="#49606b" font-size="17" font-weight="400">Fail</text>
+<rect x="284" y="182" width="138" height="44" rx="22" fill="#0b3140" stroke="none" stroke-width="1.5"/>
+<text x="353" y="210" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">Failed</text>
+<text x="18" y="316" text-anchor="start" fill="#122b36" font-size="17" font-weight="700">Active or paused</text>
+<path d="M165 310L279 310" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M271.0 315.0L279.0 310.0L271.0 305.0" fill="none" stroke="#49606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="220" y="298" text-anchor="middle" fill="#49606b" font-size="17" font-weight="400">Cancel</text>
+<rect x="284" y="288" width="138" height="44" rx="22" fill="#0b3140" stroke="none" stroke-width="1.5"/>
+<text x="353" y="316" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">Cancelled</text>
+</g>
+</g></svg>

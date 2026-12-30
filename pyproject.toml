@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r550-acquisition-system"
+version = "0.1.0"
+description = "Supervised acquisition sessions with typed ports and deterministic event replay"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [{name = "R550 Acquisition System contributors"}]
+keywords = ["acquisition", "event-replay", "state-machine", "simulation"]
+dependencies = []
+
+[project.scripts]
+r550 = "r550_acquisition.cli:main"
+
+[tool.setuptools]
+packages = ["r550_acquisition"]
+
+[tool.setuptools.package-data]
+r550_acquisition = ["py.typed"]

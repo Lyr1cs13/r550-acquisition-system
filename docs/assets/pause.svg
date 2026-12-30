@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">Replay of the symbolic pause fixture</title>
+  <desc id="desc">Seven events. At event three an unknown check pauses the session. No item is consumed. Resume obtains fresh permission. The final three items comprise one accepted, one missing and one rejected.</desc>
+  <style>
+    text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#16354c}
+    .mono{font-family:Consolas,monospace;font-size:19px;font-weight:600}
+    .index{font-size:15px;letter-spacing:2px;fill:#587188}
+    .axis{font-size:17px;fill:#4a667a;font-weight:600}
+  </style>
+  <rect width="1280" height="340" rx="19" fill="#f2f7fa"/>
+  <text x="34" y="43" font-size="23" font-weight="bold">An unknown check leaves the next item untouched</text>
+  <text x="1242" y="42" text-anchor="end" class="index">SYNTHETIC  /  PAUSE</text>
+  <path d="M35 66H1245M35 253H1245" stroke="#c9dce3"/>
+  <rect x="479" y="76" width="146" height="168" rx="11" fill="#ffedd4"/>
+  <text class="axis" x="36" y="127">Event</text>
+  <text class="axis" x="36" y="175">Phase</text>
+  <text class="axis" x="36" y="226">Items so far</text>
+  <path d="M248 169H1160" stroke="#75a7b0" stroke-width="3"/>
+  <g transform="translate(248 0)" text-anchor="middle">
+    <text y="99" class="index">01</text>
+    <text y="127" class="mono">start</text>
+    <rect x="-56" y="150" width="112" height="38" rx="19" fill="#116f6a"/>
+    <text y="175" font-size="18" style="fill:#fff">active</text>
+    <text y="226" class="mono">0</text>
+  </g>
+  <g transform="translate(400 0)" text-anchor="middle">
+    <text y="99" class="index">02</text>
+    <text y="127" class="mono">accept</text>
+    <rect x="-56" y="150" width="112" height="38" rx="19" fill="#116f6a"/>
+    <text y="175" font-size="18" style="fill:#fff">active</text>
+    <text y="226" class="mono">1</text>
+  </g>
+  <g transform="translate(552 0)" text-anchor="middle">
+    <text y="99" class="index">03</text>
+    <text y="127" class="mono">uncertain</text>
+    <rect x="-56" y="150" width="112" height="38" rx="19" fill="#924310"/>
+    <text y="175" font-size="18" style="fill:#fff">paused</text>
+    <text y="226" class="mono">1</text>
+  </g>
+  <g transform="translate(704 0)" text-anchor="middle">
+    <text y="99" class="index">04</text>
+    <text y="127" class="mono">resume</text>
+    <rect x="-56" y="150" width="112" height="38" rx="19" fill="#116f6a"/>
+    <text y="175" font-size="18" style="fill:#fff">active</text>
+    <text y="226" class="mono">1</text>
+  </g>
+  <g transform="translate(856 0)" text-anchor="middle">
+    <text y="99" class="index">05</text>
+    <text y="127" class="mono">gap</text>
+    <rect x="-56" y="150" width="112" height="38" rx="19" fill="#116f6a"/>
+    <text y="175" font-size="18" style="fill:#fff">active</text>
+    <text y="226" class="mono">2</text>
+  </g>
+  <g transform="translate(1008 0)" text-anchor="middle">
+    <text y="99" class="index">06</text>
+    <text y="127" class="mono">reject</text>
+    <rect x="-56" y="150" width="112" height="38" rx="19" fill="#116f6a"/>
+    <text y="175" font-size="18" style="fill:#fff">active</text>
+    <text y="226" class="mono">3</text>
+  </g>
+  <g transform="translate(1160 0)" text-anchor="middle">
+    <text y="99" class="index">07</text>
+    <text y="127" class="mono">end</text>
+    <rect x="-56" y="150" width="112" height="38" rx="19" fill="#214c77"/>
+    <text y="175" font-size="18" style="fill:#fff">complete</text>
+    <text y="226" class="mono">3</text>
+  </g>
+  <circle cx="45" cy="294" r="6" fill="#c36627"/><text x="64" y="300" font-size="19">03 · release the lease</text>
+  <path d="M277 294H347m-9-7 9 7-9 7" fill="none" stroke="#52788a" stroke-width="2"/>
+  <circle cx="384" cy="294" r="6" fill="#116f6a"/><text x="403" y="300" font-size="19">04 · check again</text>
+  <path d="M588 276V312" stroke="#b4ccd6"/>
+  <text x="632" y="300" font-size="19" font-weight="600">Final tally</text>
+  <text x="767" y="300" font-size="19">1 accepted</text><text x="947" y="300" font-size="19">1 missing</text><text x="1116" y="300" font-size="19">1 rejected</text>
+</svg>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'">
+  <title>R550 · Event replay</title>
+  <link rel="stylesheet" href="assets/lab.css">
+  <script defer src="assets/runs.js"></script>
+  <script defer src="assets/lab.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="name"><span class="mark" aria-hidden="true">◈</span> R550 <span> / </span> <span data-text="label">EVENT REPLAY</span></div>
+      <button id="language" type="button">中文</button>
+    </header>
+    <h1 data-text="title">Follow a session, one event at a time.</h1>
+    <p class="intro" data-text="intro">These symbolic runs were produced and verified by the Python runtime. Select a step to inspect its effect.</p>
+    <nav id="cases" aria-label="Cases"></nav>
+    <section>
+      <div class="line"><h2 data-text="timeline">Event stream</h2><code id="position"></code></div>
+      <div id="events"></div>
+      <div id="readout" aria-live="polite" aria-atomic="true">
+        <div>
+          <small data-text="transition">TRANSITION</small>
+          <h3 id="transition"></h3>
+          <p id="meaning"></p>
+        </div>
+        <dl>
+          <div><dt data-text="accepted">Accepted</dt><dd id="accepted"></dd></div>
+          <div><dt data-text="missing">Missing</dt><dd id="missing"></dd></div>
+          <div><dt data-text="rejected">Rejected</dt><dd id="rejected"></dd></div>
+        </dl>
+      </div>
+      <div id="controls" class="line">
+        <div><button type="button" id="previous" data-text="previous">← Back</button>
+        <button type="button" id="next" data-text="next">Next →</button></div>
+        <code id="event"></code>
+      </div>
+    </section>
+    <details>
+      <summary data-text="bytes">Inspect the complete synthetic JSON Lines trace</summary>
+      <pre id="trace"></pre>
+    </details>
+    <footer><span data-text="repeat">Reproduce in Python</span><code id="command"></code></footer>
+    <noscript>This offline example requires JavaScript. The same traces are available through the Python CLI.</noscript>
+  </main>
+</body>
+</html>

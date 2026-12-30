@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="444" viewBox="0 0 1280 444" role="img" aria-labelledby="title desc">
+  <title id="title">R550 Acquisition System</title>
+  <desc id="desc">A typed Python runtime connects an admission gate, a supervised session and a replayable event trace.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#061827"/><stop offset="1" stop-color="#102b40"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#1faca7" stop-opacity=".29"/><stop offset="1" stop-color="#12304b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" x2=".9" y2="1">
+      <stop stop-color="#50ead5"/><stop offset="1" stop-color="#219f9c"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" x2=".8" y2="1">
+      <stop stop-color="#53b6fa"/><stop offset="1" stop-color="#1b5795"/>
+    </linearGradient>
+    <pattern id="points" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b8ede8" opacity=".19"/>
+    </pattern>
+    <g id="board" stroke-linejoin="round">
+      <path d="M-171 0 0 76 171 0V16L0 92-171 16Z" fill="currentColor" fill-opacity=".26" stroke="currentColor"/>
+      <path d="M0 76V92M-171 9 0 85 171 9" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+      <path d="M-171 0 0-76 171 0 0 76Z" stroke="currentColor" stroke-width="2"/>
+      <path d="M-149 0 0-66 149 0 0 66Z" fill="none" stroke="currentColor" opacity=".52"/>
+      <g fill="currentColor">
+        <circle cx="-134" cy="0" r="3"/><circle cx="134" cy="0" r="3"/>
+        <circle cx="0" cy="-59" r="3"/><circle cx="0" cy="59" r="3"/>
+      </g>
+    </g>
+    <g id="pip"><circle r="6" fill="#0c2232" stroke="currentColor" stroke-width="2"/><circle r="2.5" fill="currentColor"/></g>
+  </defs>
+  <rect width="1280" height="444" rx="22" fill="url(#bg)"/>
+  <rect x="560" y="1" width="706" height="442" fill="url(#points)"/>
+  <ellipse cx="870" cy="221" rx="395" ry="221" fill="url(#glow)"/>
+  <g stroke="#3d738b" stroke-width="1" fill="none" opacity=".44">
+    <path d="M552 346 1085 109H1250M552 373 1085 136H1250M634 33 1160 266H1259M716 22 1184 230H1259"/>
+    <path d="M601 136H669L1079 318H1232M646 410 1100 208H1232"/>
+    <ellipse cx="866" cy="230" rx="262" ry="131" transform="rotate(-23 866 230)" stroke-dasharray="4 9"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g transform="translate(68 57)" fill="none" stroke="#65f1d7" stroke-width="4" stroke-linejoin="round">
+      <path d="M0 12 21 1 42 12 21 23Z"/><path d="m0 21 21 11 21-11m-42 9 21 11 21-11"/>
+    </g>
+    <text x="130" y="84" fill="#90d4d2" font-size="17" font-weight="600" letter-spacing="3.2">REFERENCE ARCHITECTURE</text>
+    <text x="61" y="208" fill="#f6fbff" font-size="123" font-weight="800" letter-spacing="-5">R550</text>
+    <text x="66" y="268" fill="#ecf5ff" font-size="48" font-weight="650" letter-spacing="-1.6">Acquisition System</text>
+    <text x="68" y="318" fill="#b5ccde" font-size="23">Supervise a session. Replay its decisions.</text>
+    <g font-size="17" font-weight="600" text-anchor="middle">
+      <rect x="68" y="357" width="145" height="38" rx="19" fill="#1c4449" stroke="#39716e"/>
+      <text x="140" y="382" fill="#91f6e0">Python 3.11+</text>
+      <rect x="224" y="357" width="182" height="38" rx="19" fill="#132f46" stroke="#34536b"/>
+      <text x="315" y="382" fill="#d0e6f7">Standard library</text>
+      <rect x="417" y="357" width="90" height="38" rx="19" fill="#132f46" stroke="#34536b"/>
+      <text x="462" y="382" fill="#d0e6f7">MIT</text>
+    </g>
+  </g>
+  <g transform="translate(864 212)">
+    <path d="M-171-90V102M171-90V102M0-151V184M-96-134V67M96-134V67" stroke="#6ce3e1" stroke-dasharray="4 6" opacity=".65"/>
+    <g transform="translate(0 101)" color="#9bbcff">
+      <use href="#board" fill="#243c66"/>
+      <g fill="none" stroke-linecap="round" stroke="#c6d6ff" stroke-width="6">
+        <path d="M-62-1-5-26M-39 9 18-16M-16 19 41-6M7 29 64 4"/>
+      </g>
+    </g>
+    <g color="#83d6ff">
+      <use href="#board" fill="url(#core)"/>
+      <path d="M-78 3H-42L-24-18-3 21 15-5 25 3H78" stroke="#e0f8ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <g transform="translate(0 -101)" color="#83fae2">
+      <use href="#board" fill="url(#top)"/>
+      <path d="m-59 0 59-27 59 27-59 27Z" fill="#083948" fill-opacity=".78" stroke="#adfff3" stroke-width="2.5"/>
+      <path d="m-21 0 14 9L22-8" stroke="#adfff3" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+    </g>
+    <g stroke-width="1.7" fill="none">
+      <path d="M-171-101H-211L-244-66H-276M-171 0H-276M-171 101H-211L-244 66H-276" stroke="#5bc3b8"/>
+      <g color="#70ead9"><use href="#pip" x="-276" y="-66"/><use href="#pip" x="-276"/><use href="#pip" x="-276" y="66"/></g>
+    </g>
+    <g transform="translate(171 -101)" color="#8effe2">
+      <path d="M0 0H44" stroke="currentColor" stroke-width="1.6"/>
+      <use href="#pip"/><text x="57" y="6" fill="currentColor" font-family="Consolas,monospace" font-size="20" font-weight="bold" letter-spacing="2">GATE</text>
+    </g>
+    <g transform="translate(171 0)" color="#9fddff">
+      <path d="M0 0H44" stroke="currentColor" stroke-width="1.6"/>
+      <use href="#pip"/><text x="57" y="6" fill="currentColor" font-family="Consolas,monospace" font-size="20" font-weight="bold" letter-spacing="2">SESSION</text>
+    </g>
+    <g transform="translate(171 101)" color="#bbcaff">
+      <path d="M0 0H44" stroke="currentColor" stroke-width="1.6"/>
+      <use href="#pip"/><text x="57" y="6" fill="currentColor" font-family="Consolas,monospace" font-size="20" font-weight="bold" letter-spacing="2">TRACE</text>
+    </g>
+  </g>
+</svg>

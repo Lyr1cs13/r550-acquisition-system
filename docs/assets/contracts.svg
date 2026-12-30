@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="682" viewBox="0 0 1280 682" role="img" aria-labelledby="t d">
+  <title id="t">R550 public architecture</title>
+  <desc id="d">A gate and a lease admit the session. One step passes an item from source to receiver. Only the outcome enters the event stream. Live operation and replay share a reducer.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 7 3 0 6Z" fill="#43687b"/></marker>
+    <marker id="back" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 7 3 0 6Z" fill="#0d7b72"/></marker>
+  </defs>
+  <style>
+    text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#173346}
+    .label{font-size:25px;font-weight:700}.note{font-size:18px;fill:#486579}
+    .code{font:18px Consolas,monospace;fill:#185996}
+    .eyebrow{font-size:15px;font-weight:700;letter-spacing:2px;fill:#406576}
+    .wire{fill:none;stroke:#43687b;stroke-width:2.5;marker-end:url(#arrow)}
+    .response{fill:none;stroke:#0d7b72;stroke-width:2.5;stroke-dasharray:7 5;marker-end:url(#back)}
+  </style>
+  <rect width="1280" height="682" rx="20" fill="#f4f8fb"/>
+  <text x="36" y="45" class="eyebrow">R550  /  PUBLIC CONTRACTS</text>
+  <path d="M737 40H790" class="wire"/><text x="804" y="46" class="note">forward flow</text>
+  <path d="M961 40H1014" class="response"/><text x="1028" y="46" class="note">decision or replay</text>
+  <g stroke="#cadce5" stroke-dasharray="5 6"><path d="M37 245H1243M37 454H1243"/></g>
+  <g transform="translate(38 111)">
+    <text class="eyebrow">01</text><text y="36" class="label">Admit</text>
+    <text y="65" class="note">Readiness</text><text y="88" class="note">+ ownership</text>
+  </g>
+  <g transform="translate(38 312)">
+    <text class="eyebrow">02</text><text y="36" class="label">Transfer</text>
+    <text y="65" class="note">Opaque</text><text y="88" class="note">payload</text>
+  </g>
+  <g transform="translate(38 513)">
+    <text class="eyebrow">03</text><text y="36" class="label">Account</text>
+    <text y="65" class="note">Closed</text><text y="88" class="note">vocabulary</text>
+  </g>
+  <g transform="translate(217 84)">
+    <rect width="268" height="123" rx="13" fill="#fff" stroke="#bfd4de" stroke-width="1.5"/>
+    <text x="19" y="36" class="label">Gate</text>
+    <text x="19" y="70" class="code">check()</text>
+    <text x="19" y="99" class="note">ready · blocked · unknown</text>
+  </g>
+  <g transform="translate(596 84)">
+    <rect width="268" height="123" rx="13" fill="#e0f6f1" stroke="#287f80" stroke-width="1.5"/>
+    <text x="19" y="36" class="label">Session[T]</text>
+    <text x="19" y="70" class="code">start() · resume()</text>
+    <text x="19" y="99" class="note">admit one writer</text>
+  </g>
+  <g transform="translate(975 84)">
+    <rect width="268" height="123" rx="13" fill="#fff" stroke="#bfd4de" stroke-width="1.5"/>
+    <text x="19" y="36" class="label">Lease</text>
+    <text x="19" y="70" class="code">claim · release</text>
+    <text x="19" y="99" class="note">shared within a process</text>
+  </g>
+  <g transform="translate(217 285)">
+    <rect width="268" height="123" rx="13" fill="#fff" stroke="#bfd4de" stroke-width="1.5"/>
+    <text x="19" y="36" class="label">Source[T]</text>
+    <text x="19" y="70" class="code">read()</text>
+    <text x="19" y="99" class="note">opaque item or end</text>
+  </g>
+  <g transform="translate(596 285)">
+    <rect width="268" height="123" rx="13" fill="#0e3046" stroke="#287f80" stroke-width="1.5"/>
+    <text x="19" y="36" class="label" style="fill:#effcff">Session[T]</text>
+    <text x="19" y="70" class="code" style="fill:#75ecd8">step()</text>
+    <text x="19" y="99" class="note" style="fill:#c1deec">one guarded handoff</text>
+  </g>
+  <g transform="translate(975 285)">
+    <rect width="268" height="123" rx="13" fill="#fff" stroke="#bfd4de" stroke-width="1.5"/>
+    <text x="19" y="36" class="label">Receiver[T]</text>
+    <text x="19" y="70" class="code">commit(item)</text>
+    <text x="19" y="99" class="note">return a disposition</text>
+  </g>
+  <g transform="translate(217 486)">
+    <rect width="268" height="123" rx="13" fill="#fff" stroke="#bfd4de" stroke-width="1.5"/>
+    <text x="19" y="36" class="label">Summary</text>
+    <text x="19" y="70" class="code">project(events)</text>
+    <text x="19" y="99" class="note">immutable status</text>
+  </g>
+  <g transform="translate(596 486)">
+    <rect width="268" height="123" rx="13" fill="#e0f6f1" stroke="#287f80" stroke-width="1.5"/>
+    <text x="19" y="36" class="label">Reducer</text>
+    <text x="19" y="70" class="code">advance(state, event)</text>
+    <text x="19" y="99" class="note">check each transition</text>
+  </g>
+  <g transform="translate(975 486)">
+    <rect width="268" height="123" rx="13" fill="#fff" stroke="#bfd4de" stroke-width="1.5"/>
+    <text x="19" y="36" class="label">Trace</text>
+    <text x="19" y="70" class="code">encode() · verify()</text>
+    <text x="19" y="99" class="note">ordered events + digest</text>
+  </g>
+  <path d="M485 146H590" class="wire"/>
+  <path d="M975 146H870" class="wire"/>
+  <path d="M730 207V279" class="wire"/>
+  <path d="M485 347H590" class="wire"/>
+  <path d="M864 347H969" class="wire"/>
+  <path d="M730 408V480" class="wire"/>
+  <path d="M596 547H491" class="wire"/>
+  <path d="M864 530H969" class="wire"/>
+  <path d="M1109 408V436H827V413" class="response"/>
+  <path d="M975 579H870" class="response"/>
+  <g text-anchor="middle" class="note">
+    <text x="540" y="133">decision</text><text x="919" y="133">access</text>
+    <text x="540" y="333">item</text><text x="919" y="333">item</text>
+    <text x="540" y="534">state</text><text x="919" y="517">event</text><text x="919" y="570">replay</text>
+  </g>
+  <text x="749" y="240" class="note">active</text><text x="749" y="476" class="note">event</text>
+  <rect x="922" y="419" width="123" height="29" fill="#f4f8fb"/><text x="936" y="441" class="note">disposition</text>
+  <path d="M222 646H249" stroke="#17716e" stroke-width="4"/>
+  <text x="262" y="653" class="note">Payloads stop at the receiver. The trace contains only typed lifecycle events and framing.</text>
+</svg>

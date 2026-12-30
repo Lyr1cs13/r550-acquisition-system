@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="690" viewBox="0 0 1280 690" role="img" aria-labelledby="t d">
+  <title id="t">System map and public implementation boundary</title>
+  <desc id="d">Control admits work from the coordinator and health gates. Data flows to the receiver. Audit compares replay with an independent index. Operations have a separate read-only view.</desc>
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 7 3 0 6Z" fill="#41647b"/></marker>
+  </defs>
+  <style>
+    text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#173247}
+    .title{font-size:23px;font-weight:700}.cap{font-size:14px;letter-spacing:1.6px;font-weight:700}
+    .sub{font-size:18px;fill:#425e73}
+    .flow{stroke:#41647b;fill:none;stroke-width:2.3;marker-end:url(#ar)}
+  </style>
+  <rect width="1280" height="690" fill="#f3f7fa" rx="20"/>
+  <text x="35" y="49" style="font-size:27px;font-weight:700">System map</text>
+  <g transform="translate(512 28)"><rect width="86" height="27" rx="5" fill="#117365"/><text x="43" y="19" text-anchor="middle" class="cap" style="fill:#fff">CORE</text><text x="97" y="20" class="sub">runnable</text></g>
+  <g transform="translate(730 28)"><rect width="86" height="27" rx="5" fill="#2661a4"/><text x="43" y="19" text-anchor="middle" class="cap" style="fill:#fff">PORT</text><text x="97" y="20" class="sub">interface</text></g>
+  <g transform="translate(944 28)"><rect width="86" height="27" rx="5" fill="#74518b"/><text x="43" y="19" text-anchor="middle" class="cap" style="fill:#fff">DESIGN</text><text x="97" y="20" class="sub">architecture only</text></g>
+  <path d="M34 79H1246M34 236H1246M34 405H1246" stroke="#d2dfe7" stroke-dasharray="5 5"/>
+  <g transform="translate(34 147)">
+    <text class="title">Control</text><text y="30" class="sub">Who may act?</text>
+  </g>
+  <g transform="translate(34 314)">
+    <text class="title">Data</text><text y="30" class="sub">Who receives?</text>
+  </g>
+  <g transform="translate(34 481)">
+    <text class="title">Review</text><text y="30" class="sub">What agrees?</text>
+  </g>
+  <g transform="translate(202 102)">
+    <rect width="233" height="110" rx="11" fill="#f4eef7" stroke="#74518b" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="16" y="27" class="cap" style="fill:#74518b">DESIGN</text>
+    <text x="16" y="59" class="title">Intent</text><text x="16" y="87" class="sub">caller requests</text>
+  </g>
+  <g transform="translate(472 102)">
+    <rect width="233" height="110" rx="11" fill="#f4eef7" stroke="#74518b" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="16" y="27" class="cap" style="fill:#74518b">DESIGN</text>
+    <text x="16" y="59" class="title">Coordinator</text><text x="16" y="87" class="sub">arbitration policy</text>
+  </g>
+  <g transform="translate(742 102)">
+    <rect width="233" height="110" rx="11" fill="#e0f5ef" stroke="#117365" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#117365">CORE</text>
+    <text x="16" y="59" class="title">Session + Lease</text><text x="16" y="87" class="sub">exclusive entry</text>
+  </g>
+  <g transform="translate(1012 102)">
+    <rect width="233" height="110" rx="11" fill="#e0f5ef" stroke="#117365" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#117365">CORE</text>
+    <text x="16" y="59" class="title">HealthGate</text><text x="16" y="87" class="sub">required probes</text>
+  </g>
+  <g transform="translate(202 269)">
+    <rect width="233" height="110" rx="11" fill="#e5f1ff" stroke="#2661a4" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#2661a4">PORT</text>
+    <text x="16" y="59" class="title">Source[T]</text><text x="16" y="87" class="sub">device adapter</text>
+  </g>
+  <g transform="translate(472 269)">
+    <rect width="233" height="110" rx="11" fill="#e0f5ef" stroke="#117365" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#117365">CORE</text>
+    <text x="16" y="59" class="title">Step</text><text x="16" y="87" class="sub">guarded transfer</text>
+  </g>
+  <g transform="translate(742 269)">
+    <rect width="233" height="110" rx="11" fill="#e5f1ff" stroke="#2661a4" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#2661a4">PORT</text>
+    <text x="16" y="59" class="title">Receiver[T]</text><text x="16" y="87" class="sub">commit decision</text>
+  </g>
+  <g transform="translate(1012 269)">
+    <rect width="233" height="110" rx="11" fill="#f4eef7" stroke="#74518b" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="16" y="27" class="cap" style="fill:#74518b">DESIGN</text>
+    <text x="16" y="59" class="title">Store + index</text><text x="16" y="87" class="sub">durable records</text>
+  </g>
+  <g transform="translate(202 436)">
+    <rect width="233" height="110" rx="11" fill="#e0f5ef" stroke="#117365" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#117365">CORE</text>
+    <text x="16" y="59" class="title">Trace</text><text x="16" y="87" class="sub">canonical events</text>
+  </g>
+  <g transform="translate(472 436)">
+    <rect width="233" height="110" rx="11" fill="#e0f5ef" stroke="#117365" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#117365">CORE</text>
+    <text x="16" y="59" class="title">Projection</text><text x="16" y="87" class="sub">immutable status</text>
+  </g>
+  <g transform="translate(742 436)">
+    <rect width="233" height="110" rx="11" fill="#e0f5ef" stroke="#117365" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#117365">CORE</text>
+    <text x="16" y="59" class="title">Reconciliation</text><text x="16" y="87" class="sub">compare totals</text>
+  </g>
+  <g transform="translate(1012 436)">
+    <rect width="233" height="110" rx="11" fill="#e5f1ff" stroke="#2661a4" stroke-width="1.5"/>
+    <text x="16" y="27" class="cap" style="fill:#2661a4">PORT</text>
+    <text x="16" y="59" class="title">IndexView</text><text x="16" y="87" class="sub">independent counts</text>
+  </g>
+  <path d="M435 157H469" class="flow"/>
+  <path d="M705 157H739" class="flow"/>
+  <path d="M1012 157H978" class="flow"/>
+  <path d="M435 324H469" class="flow"/>
+  <path d="M705 324H739" class="flow"/>
+  <path d="M975 324H1009" class="flow"/>
+  <path d="M435 491H469" class="flow"/>
+  <path d="M705 491H739" class="flow"/>
+  <path d="M1012 491H978" class="flow"/>
+  <path d="M858 212V234Q858 240 852 240H594Q588 240 588 246V266" class="flow"/>
+  <path d="M588 379V399Q588 407 580 407H326Q318 407 318 415V433" class="flow"/>
+  <path d="M1128 379V433" class="flow"/>
+  <rect x="34" y="584" width="1212" height="74" rx="12" fill="#102d41"/>
+  <text x="56" y="629" class="title" style="fill:#92eee0">Operations</text>
+  <text x="257" y="628" style="fill:white;font-size:20px">Read-only status</text>
+  <text x="526" y="628" style="fill:white;font-size:20px">Explicit recovery</text>
+  <text x="817" y="628" style="fill:white;font-size:20px">Release and rollback boundaries</text>
+  <path d="M588 546V581" class="flow"/>
+  <path d="M223 604V637M491 604V637M780 604V637" stroke="#41647b"/>
+</svg>
